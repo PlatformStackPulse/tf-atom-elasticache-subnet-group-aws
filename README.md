@@ -24,7 +24,7 @@ A tf-label-compliant Terraform atom that provisions an AWS ElastiCache subnet gr
 
 ```hcl
 module "elasticache_subnet_group" {
-  source = "git::https://github.com/PlatformStackPulse/tf-atom-elasticache-subnet-group-aws.git?ref=v1.0.0"
+  source = "git::https://github.com/PlatformStackPulse/tf-atom-elasticache-subnet-group-aws.git?ref=v1.2.0"
 
   namespace   = "eg"
   environment = "uw2"
